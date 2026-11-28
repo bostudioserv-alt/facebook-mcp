@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "facebook-mcp"
+version = "0.1.0"
+description = "Model Context Protocol (MCP) server for Facebook Page auditing, brand asset harvesting, screenshots, and Official Meta Graph API publishing."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abdu Helal" }]
+requires-python = ">=3.10"
+keywords = ["mcp", "claude", "claude-code", "facebook", "meta-graph-api", "social-media", "brand-audit"]
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "pydantic>=2.6.0",
+    "playwright>=1.40.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/bostudioserv-alt/facebook-mcp"
+Repository = "https://github.com/bostudioserv-alt/facebook-mcp"
+
+[project.scripts]
+facebook-mcp = "facebook_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
