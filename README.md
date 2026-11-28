@@ -1,4 +1,6 @@
-# Facebook MCP Server (`facebook-mcp`)
+﻿# Facebook MCP Server (`facebook-mcp`)
+
+[![facebook-mcp MCP server](https://glama.ai/mcp/servers/bostudioserv-alt/facebook-mcp/badges/score.svg)](https://glama.ai/mcp/servers/bostudioserv-alt/facebook-mcp) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Model Context Protocol (MCP) server for **Facebook Page Auditing, Brand Asset Harvesting, Screenshots, and Official Meta Graph API Publishing** for **Claude Code** and **Claude Desktop**.
 

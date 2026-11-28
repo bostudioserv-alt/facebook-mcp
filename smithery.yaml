@@ -1,0 +1,16 @@
+﻿startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      metaAccessToken:
+        type: string
+        description: Optional Official Meta Graph API access token
+  commandFunction: |-
+    (config) => ({
+      command: 'uvx',
+      args: ['--from', 'git+https://github.com/bostudioserv-alt/facebook-mcp', 'facebook-mcp'],
+      env: {
+        ...(config.metaAccessToken ? { META_ACCESS_TOKEN: config.metaAccessToken } : {})
+      }
+    })
